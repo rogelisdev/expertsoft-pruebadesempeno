@@ -1,0 +1,30 @@
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>exportsoft</title>
+  <link rel="stylesheet" href="./app/css/style.css" />
+</head>
+<body>
+  <h1>Customers</h1>
+
+  <form id="clienteForm">
+    <input type="text" id="name_customer" placeholder="example: rogelis garcia" required />
+    <input type="text" id="identification" placeholder="example: 123" required />
+    <input type="text" id="phone_number" placeholder="example:300000" />
+    <input type="email" id="email" placeholder="example:hello@gmail.com" />
+    <button type="submit">Add new customer</button>
+  </form>
+
+  <table id="clientesTable">
+    <thead>
+      <tr>
+        <th>ID</th><th>full name</th><th>identification</th><th>phone number</th><th>email</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="./app/js/main.js"></script>
+</body>
+</html>
